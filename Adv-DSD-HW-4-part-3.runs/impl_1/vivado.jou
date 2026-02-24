@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Feb 23 23:58:14 2026
+# Process ID         : 26508
+# Current directory  : C:/Users/christian/Adv-DSD-HW-4-part-3/Adv-DSD-HW-4-part-3.runs/impl_1
+# Command line       : vivado.exe -log TOP.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source TOP.tcl -notrace
+# Log file           : C:/Users/christian/Adv-DSD-HW-4-part-3/Adv-DSD-HW-4-part-3.runs/impl_1/TOP.vdi
+# Journal file       : C:/Users/christian/Adv-DSD-HW-4-part-3/Adv-DSD-HW-4-part-3.runs/impl_1\vivado.jou
+# Running On         : Christian-Desktop
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i7-14700K
+# CPU Frequency      : 2995 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 34114 MB
+# Swap memory        : 11134 MB
+# Total Virtual      : 45248 MB
+# Available Virtual  : 3146 MB
+#-----------------------------------------------------------
+source TOP.tcl -notrace
